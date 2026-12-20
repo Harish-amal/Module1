@@ -22,7 +22,6 @@ else:
 ```
 ## Output
 
-<img width="1738" height="985" alt="image" src="https://github.com/user-attachments/assets/123aef6c-c164-4bb3-9d97-3ef1dbfe8c18" />
+<img width="1762" height="977" alt="image" src="https://github.com/user-attachments/assets/f9bc1313-a3ba-4c08-b03f-674f249c19c2" />
 
- 
 ## Result
